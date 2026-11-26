@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3b1f16, #713d26, #a65d35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-family: 'Poppins', sans-serif;
+    color: #4b2b1e;
+}
+
+.card {
+    background: #fff5e8;
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 7vw, 48px);
+    color: #8d4527;
+    margin: 25px 0;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #9b542e;
+    margin-bottom: 18px;
+}
+
+.message {
+    font-size: 16px;
+    line-height: 2;
+    margin: 25px auto;
+    max-width: 480px;
+}
+
+.decoration {
+    font-size: 32px;
+    margin: 15px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #a6532d;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #71391f;
+    transform: scale(1.05);
+}
+
+.thankful-box {
+    background: #f8e5cd;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.thankful-box h2 {
+    text-align: center;
+}
+
+.thankful-box p {
+    padding: 10px 0;
+    line-height: 1.7;
+}
+
+.envelope {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 75px;
+    text-decoration: none;
+    margin: 25px auto;
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: scale(1.1);
+}
+
+.envelope span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #8d4527;
+}
+
+.letter {
+    background: #fffaf0;
+    border: 1px solid #e8cba9;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    min-height: 280px;
+    line-height: 2;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.letter h2 {
+    margin-bottom: 25px;
+}
+
+.signature {
+    margin-top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #a6532d;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 30px;
+    color: #99502d;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .card {
+        padding: 35px 20px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+}
